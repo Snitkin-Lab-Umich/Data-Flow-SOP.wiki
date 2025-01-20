@@ -31,14 +31,15 @@ The following scripts perform this function:
 - `create_higher_level_dirs.py`: python script to create higher level directories in
 - `illumina/move_files_to_directories_illumina.py`:
 - `illumina/rename_samples_illumina.sh`:
-- `nanopore/move_files_to_dirs_nanopore.py`
-- `nanopore/rename_samples_nanopore.sh`
-- `processing-hybrid-samples.md`:
-- `processing-illumina-samples.md`:
-- `processing-nanopore-samples.md`:
-- `README.md`:
+- `nanopore/move_files_to_dirs_nanopore.py`:
+- `nanopore/rename_samples_nanopore.sh`: bash script that renames long read samples based on 
+- `processing-hybrid-samples.md`: contains instructions 
+- `processing-illumina-samples.md`: contains instructions 
+- `processing-nanopore-samples.md`: contains instructions 
+- `README.md`: the read
 
 The following folders perform this function:
-- `illumina/`
-- `nanopore/'
-- `pics/'
+- `illumina/`:
+- `nanopore/`:
+- `pics/`:
+
